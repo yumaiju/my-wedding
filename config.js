@@ -68,14 +68,10 @@ const CONFIG = {
   // ── 마음 전하실 곳 ──
   accounts: {
     groom: [
-      { role: "신랑", name: “윤찬희", bank: "OO은행", number: "000-000-000000" },
-      { role: "아버지", name: “윤귀모", bank: "OO은행", number: "000-000-000000" },
-      { role: "어머니", name: "김미란”, bank: "OO은행", number: "000-000-000000" }
+      { role: "신랑", name: “윤찬희", bank: "카카오뱅크", number: "3333-14-1927986" },
     ],
     bride: [
-      { role: "신부", name: “이연지", bank: "OO은행", number: "000-000-000000" },
-      { role: "아버지", name: “이관우", bank: "OO은행", number: "000-000-000000" },
-      { role: "어머니", name: “전숙이", bank: "OO은행", number: "000-000-000000" }
+      { role: "신부", name: “이연지", bank: "카카오뱅크", number: "3333-01-8657220" },
     ]
   },
 
