@@ -42,7 +42,7 @@ const CONFIG = {
     time: "15:20",
     venue: “더컨벤션 영등포",
     hall: “1층 그랜드볼룸홀",
-    address: "서울특별시 강남구 테헤란로 123",
+    address: "서울 영등포구 국회대로38길 2",
     tel: "02-6426-5000”,
     mapLinks: {
       kakao: "https://place.map.kakao.com/871883439",
