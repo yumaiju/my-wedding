@@ -38,7 +38,7 @@ const CONFIG = {
   },
 
   wedding: {
-    date: "2027-02-1”4,
+    date: "2027-02-14”,
     time: "15:20",
     venue: “더컨벤션 영등포",
     hall: “1층 그랜드볼룸홀",
