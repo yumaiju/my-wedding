@@ -20,19 +20,19 @@ const CONFIG = {
 
   // ── 메인 (히어로) ──
   groom: {
-    name: "신랑",
+    name: "윤찬희",
     nameEn: "GROOM",
-    father: "아버지",
-    mother: "어머니",
+    father: "윤귀모",
+    mother: "김미란",
     fatherDeceased: false,
     motherDeceased: false
   },
 
   bride: {
-    name: "신부",
+    name: "이연지",
     nameEn: "BRIDE",
-    father: "아버지",
-    mother: "어머니",
+    father: "이관우",
+    mother: "전숙이",
     fatherDeceased: false,
     motherDeceased: false
   },
