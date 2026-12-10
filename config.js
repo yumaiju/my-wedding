@@ -20,33 +20,33 @@ const CONFIG = {
 
   // ── 메인 (히어로) ──
   groom: {
-    name: “윤찬희",
+    name: "신랑",
     nameEn: "GROOM",
-    father: “윤귀모",
-    mother: “김미란",
+    father: "아버지",
+    mother: "어머니",
     fatherDeceased: false,
     motherDeceased: false
   },
 
   bride: {
-    name: “이연지",
+    name: "신부",
     nameEn: "BRIDE",
-    father: “이관우",
-    mother: “전숙이",
+    father: "아버지",
+    mother: "어머니",
     fatherDeceased: false,
     motherDeceased: false
   },
 
   wedding: {
-    date: "2027-02-14”,
-    time: "15:20",
-    venue: “더컨벤션 영등포",
-    hall: “1층 그랜드볼룸홀",
-    address: "서울 영등포구 국회대로38길 2",
-    tel: "02-6426-5000”,
+    date: "2025-01-01",
+    time: "13:00",
+    venue: "예식장 이름",
+    hall: "3층 그랜드홀",
+    address: "서울특별시 강남구 테헤란로 123",
+    tel: "02-1234-5678",
     mapLinks: {
-      kakao: "https://place.map.kakao.com/871883439",
-      naver: "https://m.place.naver.com/share?id=1241035074&tabsPath=%2Fhome&appMode=detail"
+      kakao: "",
+      naver: ""
     }
   },
 
@@ -68,10 +68,14 @@ const CONFIG = {
   // ── 마음 전하실 곳 ──
   accounts: {
     groom: [
-      { role: "신랑", name: “윤찬희", bank: "카카오뱅크", number: "3333-14-1927986" },
+      { role: "신랑", name: "홍길동", bank: "OO은행", number: "000-000-000000" },
+      { role: "아버지", name: "홍판서", bank: "OO은행", number: "000-000-000000" },
+      { role: "어머니", name: "김순이", bank: "OO은행", number: "000-000-000000" }
     ],
     bride: [
-      { role: "신부", name: “이연지", bank: "카카오뱅크", number: "3333-01-8657220" },
+      { role: "신부", name: "김영희", bank: "OO은행", number: "000-000-000000" },
+      { role: "아버지", name: "김철수", bank: "OO은행", number: "000-000-000000" },
+      { role: "어머니", name: "이미자", bank: "OO은행", number: "000-000-000000" }
     ]
   },
 
